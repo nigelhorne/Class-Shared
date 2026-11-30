@@ -1,6 +1,6 @@
 Revision history for Class-Shared
 
-0.001.1
+0.001.1	Mon Nov 30 12:51:53 PM EST 2026
 	- Tests: t/04-tcp.t gives each backend up to 60 seconds to start, not
 	  about 5, and a longer handshake deadline, so that it passes on slow
 	  machines.  A queue backend that does not start now fails the file
