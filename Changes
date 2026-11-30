@@ -11,6 +11,9 @@ Revision history for Class-Shared
 	  reported a broken pipe, and suggested that a token was needed.
 	- Tests: t/transition.t no longer fails when that happens.
 	  Fixes https://matrix.perl-magpie.org/results/0de71d80-ea3f-11f1-8897-9fe2dce04585
+	- Tests: t/function.t no longer hangs where pipes are two-way, as on
+	  FreeBSD.
+	  Fixes https://github.com/nigelhorne/Class-Shared/issues/1
 
 0.001.0	Thu Nov 26 09:16:20 PM EST 2026
 	First release.

@@ -12,7 +12,7 @@ use Socket qw(AF_UNIX SOCK_STREAM pack_sockaddr_un);
 use Class::Shared ();
 use Class::Shared::Protocol ();
 
-our $VERSION = '0.001.0';
+our $VERSION = '0.001.1';
 
 # Seconds to wait for a backend to start up and answer.
 our $DEFAULT_TIMEOUT = 10;
